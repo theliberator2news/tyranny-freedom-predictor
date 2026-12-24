@@ -1,0 +1,789 @@
+{
+ "meta": {
+  "trained_through": "2024-12",
+  "panel_rows": 22692,
+  "test_years": "2004-2023",
+  "vdem_through": 2025,
+  "ged_through": 2024
+ },
+ "kill25": {
+  "n": 13808,
+  "positives": 869,
+  "base_rate": 0.0629,
+  "auc": 0.952,
+  "auc_ci95": [
+   0.929,
+   0.968
+  ],
+  "avg_precision": 0.65,
+  "brier": 0.0328,
+  "brier_if_guessing_base_rate": 0.0591,
+  "calibration": [
+   {
+    "n": 7495,
+    "predicted": 0.006,
+    "happened": 0.0007
+   },
+   {
+    "n": 3067,
+    "predicted": 0.0166,
+    "happened": 0.0183
+   },
+   {
+    "n": 1470,
+    "predicted": 0.053,
+    "happened": 0.0741
+   },
+   {
+    "n": 567,
+    "predicted": 0.1386,
+    "happened": 0.0952
+   },
+   {
+    "n": 469,
+    "predicted": 0.286,
+    "happened": 0.2793
+   },
+   {
+    "n": 286,
+    "predicted": 0.5035,
+    "happened": 0.5769
+   },
+   {
+    "n": 310,
+    "predicted": 0.6979,
+    "happened": 0.7452
+   },
+   {
+    "n": 144,
+    "predicted": 0.8859,
+    "happened": 0.8194
+   }
+  ],
+  "new_outbreaks": {
+   "n": 12947,
+   "positives": 312,
+   "auc": 0.9,
+   "auc_ci95": [
+    0.86,
+    0.932
+   ]
+  },
+  "governments": 45,
+  "top30_catch": 0.847,
+  "yearly": [
+   {
+    "year": 2005,
+    "predicted": 11.3,
+    "happened": 14
+   },
+   {
+    "year": 2006,
+    "predicted": 11.2,
+    "happened": 11
+   },
+   {
+    "year": 2007,
+    "predicted": 10.8,
+    "happened": 9
+   },
+   {
+    "year": 2008,
+    "predicted": 10.1,
+    "happened": 10
+   },
+   {
+    "year": 2009,
+    "predicted": 10.1,
+    "happened": 6
+   },
+   {
+    "year": 2010,
+    "predicted": 8.7,
+    "happened": 2
+   },
+   {
+    "year": 2011,
+    "predicted": 6.3,
+    "happened": 9
+   },
+   {
+    "year": 2012,
+    "predicted": 8.3,
+    "happened": 8
+   },
+   {
+    "year": 2013,
+    "predicted": 9.1,
+    "happened": 7
+   },
+   {
+    "year": 2014,
+    "predicted": 8.4,
+    "happened": 9
+   },
+   {
+    "year": 2015,
+    "predicted": 8.5,
+    "happened": 10
+   },
+   {
+    "year": 2016,
+    "predicted": 10.2,
+    "happened": 12
+   },
+   {
+    "year": 2017,
+    "predicted": 11.0,
+    "happened": 12
+   },
+   {
+    "year": 2018,
+    "predicted": 11.4,
+    "happened": 12
+   },
+   {
+    "year": 2019,
+    "predicted": 11.6,
+    "happened": 12
+   },
+   {
+    "year": 2020,
+    "predicted": 12.2,
+    "happened": 17
+   },
+   {
+    "year": 2021,
+    "predicted": 14.2,
+    "happened": 19
+   },
+   {
+    "year": 2022,
+    "predicted": 14.3,
+    "happened": 16
+   },
+   {
+    "year": 2023,
+    "predicted": 16.1,
+    "happened": 14
+   },
+   {
+    "year": 2024,
+    "predicted": 14.3,
+    "happened": 13
+   }
+  ],
+  "simple_rule_brier": 0.0446
+ },
+ "kill100": {
+  "n": 13808,
+  "positives": 380,
+  "base_rate": 0.0275,
+  "auc": 0.949,
+  "auc_ci95": [
+   0.921,
+   0.965
+  ],
+  "avg_precision": 0.48,
+  "brier": 0.0188,
+  "brier_if_guessing_base_rate": 0.0269,
+  "calibration": [
+   {
+    "n": 10875,
+    "predicted": 0.0027,
+    "happened": 0.0026
+   },
+   {
+    "n": 1316,
+    "predicted": 0.0169,
+    "happened": 0.0266
+   },
+   {
+    "n": 723,
+    "predicted": 0.0545,
+    "happened": 0.0429
+   },
+   {
+    "n": 297,
+    "predicted": 0.1442,
+    "happened": 0.1751
+   },
+   {
+    "n": 324,
+    "predicted": 0.2911,
+    "happened": 0.2685
+   },
+   {
+    "n": 152,
+    "predicted": 0.4868,
+    "happened": 0.4408
+   },
+   {
+    "n": 88,
+    "predicted": 0.6938,
+    "happened": 0.5795
+   },
+   {
+    "n": 33,
+    "predicted": 0.8827,
+    "happened": 0.8788
+   }
+  ],
+  "new_outbreaks": {
+   "n": 13428,
+   "positives": 182,
+   "auc": 0.912,
+   "auc_ci95": [
+    0.873,
+    0.944
+   ]
+  },
+  "governments": 30
+ },
+ "kill1000": {
+  "n": 13808,
+  "positives": 33,
+  "base_rate": 0.0024,
+  "auc": 0.928,
+  "auc_ci95": [
+   0.896,
+   0.973
+  ],
+  "avg_precision": 0.125,
+  "brier": 0.0023,
+  "brier_if_guessing_base_rate": 0.0024,
+  "calibration": [
+   {
+    "n": 13014,
+    "predicted": 0.0007,
+    "happened": 0.0008
+   },
+   {
+    "n": 425,
+    "predicted": 0.0173,
+    "happened": 0.0188
+   },
+   {
+    "n": 282,
+    "predicted": 0.0518,
+    "happened": 0.0177
+   },
+   {
+    "n": 51,
+    "predicted": 0.1328,
+    "happened": 0.0196
+   },
+   {
+    "n": 27,
+    "predicted": 0.2625,
+    "happened": 0.1481
+   },
+   {
+    "n": 9,
+    "predicted": 0.4765,
+    "happened": 0.4444
+   }
+  ],
+  "new_outbreaks": {
+   "n": 13771,
+   "positives": 21,
+   "auc": 0.892,
+   "auc_ci95": [
+    0.823,
+    0.962
+   ]
+  },
+  "governments": 7
+ },
+ "less_free": {
+  "n": 4998,
+  "positives": 469,
+  "base_rate": 0.0938,
+  "auc": 0.737,
+  "auc_ci95": [
+   0.703,
+   0.774
+  ],
+  "avg_precision": 0.231,
+  "brier": 0.0792,
+  "brier_if_guessing_base_rate": 0.0862,
+  "calibration": [
+   {
+    "n": 754,
+    "predicted": 0.0061,
+    "happened": 0.0133
+   },
+   {
+    "n": 918,
+    "predicted": 0.0186,
+    "happened": 0.0349
+   },
+   {
+    "n": 2007,
+    "predicted": 0.0646,
+    "happened": 0.0802
+   },
+   {
+    "n": 912,
+    "predicted": 0.1349,
+    "happened": 0.1601
+   },
+   {
+    "n": 345,
+    "predicted": 0.2698,
+    "happened": 0.2812
+   },
+   {
+    "n": 62,
+    "predicted": 0.4617,
+    "happened": 0.371
+   }
+  ],
+  "yearly": [
+   {
+    "year": 2006,
+    "predicted": 9.2,
+    "happened": 12
+   },
+   {
+    "year": 2007,
+    "predicted": 9.6,
+    "happened": 4
+   },
+   {
+    "year": 2008,
+    "predicted": 9.7,
+    "happened": 8
+   },
+   {
+    "year": 2009,
+    "predicted": 9.9,
+    "happened": 9
+   },
+   {
+    "year": 2010,
+    "predicted": 10.1,
+    "happened": 10
+   },
+   {
+    "year": 2011,
+    "predicted": 10.8,
+    "happened": 8
+   },
+   {
+    "year": 2012,
+    "predicted": 8.6,
+    "happened": 7
+   },
+   {
+    "year": 2013,
+    "predicted": 7.9,
+    "happened": 19
+   },
+   {
+    "year": 2014,
+    "predicted": 9.2,
+    "happened": 23
+   },
+   {
+    "year": 2015,
+    "predicted": 9.6,
+    "happened": 13
+   },
+   {
+    "year": 2016,
+    "predicted": 8.6,
+    "happened": 16
+   },
+   {
+    "year": 2017,
+    "predicted": 12.7,
+    "happened": 21
+   },
+   {
+    "year": 2018,
+    "predicted": 14.6,
+    "happened": 22
+   },
+   {
+    "year": 2019,
+    "predicted": 16.4,
+    "happened": 28
+   },
+   {
+    "year": 2020,
+    "predicted": 19.4,
+    "happened": 24
+   },
+   {
+    "year": 2021,
+    "predicted": 27.1,
+    "happened": 28
+   },
+   {
+    "year": 2022,
+    "predicted": 24.5,
+    "happened": 31
+   },
+   {
+    "year": 2023,
+    "predicted": 31.1,
+    "happened": 31
+   },
+   {
+    "year": 2024,
+    "predicted": 34.5,
+    "happened": 39
+   },
+   {
+    "year": 2025,
+    "predicted": 33.1,
+    "happened": 29
+   }
+  ]
+ },
+ "freer": {
+  "n": 4998,
+  "positives": 438,
+  "base_rate": 0.0876,
+  "auc": 0.706,
+  "auc_ci95": [
+   0.665,
+   0.742
+  ],
+  "avg_precision": 0.187,
+  "brier": 0.0764,
+  "brier_if_guessing_base_rate": 0.0806,
+  "calibration": [
+   {
+    "n": 932,
+    "predicted": 0.0058,
+    "happened": 0.0
+   },
+   {
+    "n": 595,
+    "predicted": 0.0175,
+    "happened": 0.0454
+   },
+   {
+    "n": 1501,
+    "predicted": 0.0669,
+    "happened": 0.0866
+   },
+   {
+    "n": 1545,
+    "predicted": 0.1429,
+    "happened": 0.1204
+   },
+   {
+    "n": 395,
+    "predicted": 0.2415,
+    "happened": 0.2025
+   },
+   {
+    "n": 30,
+    "predicted": 0.4892,
+    "happened": 0.5
+   }
+  ],
+  "yearly": [
+   {
+    "year": 2006,
+    "predicted": 15.5,
+    "happened": 14
+   },
+   {
+    "year": 2007,
+    "predicted": 16.0,
+    "happened": 8
+   },
+   {
+    "year": 2008,
+    "predicted": 15.1,
+    "happened": 6
+   },
+   {
+    "year": 2009,
+    "predicted": 13.3,
+    "happened": 6
+   },
+   {
+    "year": 2010,
+    "predicted": 12.8,
+    "happened": 16
+   },
+   {
+    "year": 2011,
+    "predicted": 12.4,
+    "happened": 16
+   },
+   {
+    "year": 2012,
+    "predicted": 15.7,
+    "happened": 11
+   },
+   {
+    "year": 2013,
+    "predicted": 16.3,
+    "happened": 15
+   },
+   {
+    "year": 2014,
+    "predicted": 14.3,
+    "happened": 15
+   },
+   {
+    "year": 2015,
+    "predicted": 15.6,
+    "happened": 10
+   },
+   {
+    "year": 2016,
+    "predicted": 15.3,
+    "happened": 15
+   },
+   {
+    "year": 2017,
+    "predicted": 14.3,
+    "happened": 19
+   },
+   {
+    "year": 2018,
+    "predicted": 14.6,
+    "happened": 16
+   },
+   {
+    "year": 2019,
+    "predicted": 16.7,
+    "happened": 18
+   },
+   {
+    "year": 2020,
+    "predicted": 16.1,
+    "happened": 26
+   },
+   {
+    "year": 2021,
+    "predicted": 17.7,
+    "happened": 20
+   },
+   {
+    "year": 2022,
+    "predicted": 17.3,
+    "happened": 21
+   },
+   {
+    "year": 2023,
+    "predicted": 15.5,
+    "happened": 19
+   },
+   {
+    "year": 2024,
+    "predicted": 16.3,
+    "happened": 16
+   },
+   {
+    "year": 2025,
+    "predicted": 15.8,
+    "happened": 13
+   }
+  ]
+ },
+ "power_kills_1946_2014": {
+  "T": {
+   "auc": 0.75,
+   "bands": [
+    {
+     "country_years": 2232,
+     "onsets": 1,
+     "per_1000": 0.4
+    },
+    {
+     "country_years": 1226,
+     "onsets": 7,
+     "per_1000": 5.7
+    },
+    {
+     "country_years": 1596,
+     "onsets": 26,
+     "per_1000": 16.3
+    },
+    {
+     "country_years": 2177,
+     "onsets": 46,
+     "per_1000": 21.1
+    },
+    {
+     "country_years": 623,
+     "onsets": 29,
+     "per_1000": 46.5
+    }
+   ]
+  },
+  "T_noviolence": {
+   "auc": 0.717,
+   "bands": [
+    {
+     "country_years": 2765,
+     "onsets": 3,
+     "per_1000": 1.1
+    },
+    {
+     "country_years": 1315,
+     "onsets": 14,
+     "per_1000": 10.6
+    },
+    {
+     "country_years": 1250,
+     "onsets": 32,
+     "per_1000": 25.6
+    },
+    {
+     "country_years": 1496,
+     "onsets": 30,
+     "per_1000": 20.1
+    },
+    {
+     "country_years": 1028,
+     "onsets": 30,
+     "per_1000": 29.2
+    }
+   ]
+  }
+ },
+ "world_control_1900_on": {
+  "1900": 55.2,
+  "1901": 55.2,
+  "1902": 55.0,
+  "1903": 54.9,
+  "1904": 55.1,
+  "1905": 55.0,
+  "1906": 54.5,
+  "1907": 54.4,
+  "1908": 54.3,
+  "1909": 54.1,
+  "1910": 54.3,
+  "1911": 54.8,
+  "1912": 54.7,
+  "1913": 54.8,
+  "1914": 55.4,
+  "1915": 55.8,
+  "1916": 56.3,
+  "1917": 56.3,
+  "1918": 55.3,
+  "1919": 54.5,
+  "1920": 54.1,
+  "1921": 53.8,
+  "1922": 54.0,
+  "1923": 54.0,
+  "1924": 53.9,
+  "1925": 54.0,
+  "1926": 54.1,
+  "1927": 54.3,
+  "1928": 54.3,
+  "1929": 54.3,
+  "1930": 54.4,
+  "1931": 54.4,
+  "1932": 54.4,
+  "1933": 54.9,
+  "1934": 55.2,
+  "1935": 55.2,
+  "1936": 55.4,
+  "1937": 55.5,
+  "1938": 55.6,
+  "1939": 56.5,
+  "1940": 58.5,
+  "1941": 59.2,
+  "1942": 59.2,
+  "1943": 59.3,
+  "1944": 59.3,
+  "1945": 56.7,
+  "1946": 53.8,
+  "1947": 53.6,
+  "1948": 53.7,
+  "1949": 53.7,
+  "1950": 53.3,
+  "1951": 53.2,
+  "1952": 53.2,
+  "1953": 53.3,
+  "1954": 53.2,
+  "1955": 53.3,
+  "1956": 53.0,
+  "1957": 52.6,
+  "1958": 52.3,
+  "1959": 52.0,
+  "1960": 50.9,
+  "1961": 51.0,
+  "1962": 50.8,
+  "1963": 50.6,
+  "1964": 50.9,
+  "1965": 51.0,
+  "1966": 51.3,
+  "1967": 51.9,
+  "1968": 52.4,
+  "1969": 53.1,
+  "1970": 53.6,
+  "1971": 54.0,
+  "1972": 54.3,
+  "1973": 54.8,
+  "1974": 54.7,
+  "1975": 54.3,
+  "1976": 54.2,
+  "1977": 54.0,
+  "1978": 54.0,
+  "1979": 53.5,
+  "1980": 52.9,
+  "1981": 52.9,
+  "1982": 53.0,
+  "1983": 52.6,
+  "1984": 52.2,
+  "1985": 51.5,
+  "1986": 51.0,
+  "1987": 50.6,
+  "1988": 50.3,
+  "1989": 49.7,
+  "1990": 45.5,
+  "1991": 43.8,
+  "1992": 42.8,
+  "1993": 42.1,
+  "1994": 42.1,
+  "1995": 41.7,
+  "1996": 41.6,
+  "1997": 41.8,
+  "1998": 41.5,
+  "1999": 41.1,
+  "2000": 40.1,
+  "2001": 39.8,
+  "2002": 39.4,
+  "2003": 39.1,
+  "2004": 38.7,
+  "2005": 38.6,
+  "2006": 38.6,
+  "2007": 38.4,
+  "2008": 38.4,
+  "2009": 38.5,
+  "2010": 38.1,
+  "2011": 37.8,
+  "2012": 37.8,
+  "2013": 38.2,
+  "2014": 38.3,
+  "2015": 38.3,
+  "2016": 38.5,
+  "2017": 38.3,
+  "2018": 38.3,
+  "2019": 38.3,
+  "2020": 38.6,
+  "2021": 39.2,
+  "2022": 39.2,
+  "2023": 39.4,
+  "2024": 39.8,
+  "2025": 40.2
+ },
+ "stateless": {
+  "country_years": 14309,
+  "recorded": 0,
+  "lowest": 22.5,
+  "where": "Albania",
+  "year": 1915
+ }
+}

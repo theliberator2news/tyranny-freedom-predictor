@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these scores, please cite this project and the data sources listed in the README."
+title: "Tyranny and Freedom Predictor"
+type: dataset
+abstract: "Daily scores for 174 countries on two opposite ends: tyranny (killing and war, repression, forced labor, the draft and taxes) and voluntaryism (freedom from tyranny, rejection of authority, independence from government)."
+authors:
+  - alias: theliberator2news
+license: MIT
+version: "2.0"
+date-released: 2026-12-24

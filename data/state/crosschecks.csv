@@ -1,0 +1,5 @@
+key,n,r,checked_against
+war,171,0.6,"World Bank political stability and absence of violence rating, 2024"
+tax,131,0.72,"World Bank tax revenue, central government only, newest year since 2016"
+spending,133,0.86,"World Bank government expense, central government only, newest year since 2016"
+ownership,171,0.49,"World Bank regulatory quality rating, 2024"

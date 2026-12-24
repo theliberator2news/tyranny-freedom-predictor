@@ -1,0 +1,127 @@
+{
+ "ucdp_final": {
+  "version": "25.1 + 2025 published table",
+  "covers": "1989-2025",
+  "end_month": 24311,
+  "status": "ok",
+  "war_end": 24299
+ },
+ "ucdp_monthly": {
+  "status": "starts with the first automatic update"
+ },
+ "vdem": {
+  "version": "16.0",
+  "covers": "to 2025",
+  "status": "ok"
+ },
+ "tax": {
+  "version": "2023",
+  "covers": "to 2023",
+  "status": "ok"
+ },
+ "slavery": {
+  "version": "2023",
+  "covers": "2023 edition",
+  "status": "ok"
+ },
+ "population": {
+  "version": "2025",
+  "covers": "to 2025",
+  "status": "ok"
+ },
+ "births": {
+  "version": "2022",
+  "covers": "to 2022",
+  "status": "ok"
+ },
+ "schooling": {
+  "version": "2025",
+  "covers": "to 2025",
+  "status": "ok"
+ },
+ "spending": {
+  "version": "2025",
+  "covers": "to 2025",
+  "status": "ok"
+ },
+ "news": {
+  "status": "starts with the first automatic update"
+ },
+ "publish": {
+  "status": "ok",
+  "at": "2026-12-24T10:19+00:00"
+ },
+ "minds": {
+  "version": "2024",
+  "covers": "2017 to 2022",
+  "status": "ok"
+ },
+ "everyday": {
+  "version": "2025",
+  "covers": "to 2025",
+  "status": "ok"
+ },
+ "trust": {
+  "version": "2022",
+  "covers": "to 2022",
+  "status": "ok"
+ },
+ "defi": {
+  "version": "2026-12-23",
+  "covers": "to 2026-12-23",
+  "status": "ok"
+ },
+ "crypto": {
+  "version": "2026",
+  "covers": "July 2025 to June 2026",
+  "status": "ok"
+ },
+ "homeschool": {
+  "version": "2026",
+  "covers": "as listed in December 2026",
+  "status": "ok"
+ },
+ "organic": {
+  "version": "2020",
+  "covers": "2020",
+  "status": "ok"
+ },
+ "choice": {
+  "version": "2023",
+  "covers": "2020 to 2022",
+  "status": "ok"
+ },
+ "covid": {
+  "version": "final",
+  "covers": "2020 to 2022",
+  "status": "ok"
+ },
+ "ucdp_wars": {
+  "version": "25.1",
+  "covers": "1946-2024",
+  "status": "ok"
+ },
+ "freedom_house": {
+  "version": "2025",
+  "covers": "to 2025",
+  "status": "ok"
+ },
+ "draft": {
+  "version": "2026",
+  "covers": "as listed in 2026",
+  "status": "ok"
+ },
+ "words": {
+  "version": "2022",
+  "covers": "to 2022",
+  "status": "ok"
+ },
+ "views": {
+  "status": "starts with the first automatic update"
+ },
+ "crosschecks": {
+  "version": "2026",
+  "covers": "checked in December 2026",
+  "status": "ok"
+ }
+}
