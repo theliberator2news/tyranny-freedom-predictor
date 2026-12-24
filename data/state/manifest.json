@@ -1,23 +1,60 @@
 {
  "ucdp_final": {
-  "version": "25.1 + 2025 published table",
+  "version": "261",
   "covers": "1989-2025",
   "end_month": 24311,
   "status": "ok",
-  "war_end": 24299
+  "war_end": 24311,
+  "checked": "2026-12-24T22:14+00:00",
+  "per_month": 2148,
+  "updated": "2026-12-24"
  },
  "ucdp_monthly": {
-  "status": "starts with the first automatic update"
+  "status": "ok",
+  "checked": "2026-12-24T22:14+00:00",
+  "version": "2026-11",
+  "covers": "to 2026-11",
+  "files": {
+   "GEDEvent_v26_0_1.csv": "2026-12-24",
+   "GEDEvent_v26_0_10.csv": "2026-12-24",
+   "GEDEvent_v26_0_11.csv": "2026-12-24",
+   "GEDEvent_v26_0_2.csv": "2026-12-24",
+   "GEDEvent_v26_0_3.csv": "2026-12-24",
+   "GEDEvent_v26_0_4.csv": "2026-12-24",
+   "GEDEvent_v26_0_5.csv": "2026-12-24",
+   "GEDEvent_v26_0_6.csv": "2026-12-24",
+   "GEDEvent_v26_0_7.csv": "2026-12-24",
+   "GEDEvent_v26_0_8.csv": "2026-12-24",
+   "GEDEvent_v26_0_9.csv": "2026-12-24",
+   "GEDEvent_v26_01_26_09.csv": "2026-12-24"
+  },
+  "months": {
+   "24312": 1,
+   "24313": 1,
+   "24314": 1,
+   "24315": 1,
+   "24316": 1,
+   "24317": 1,
+   "24318": 1,
+   "24319": 1,
+   "24320": 1,
+   "24321": 0,
+   "24322": 0
+  },
+  "updated": "2026-12-24"
  },
  "vdem": {
   "version": "16.0",
   "covers": "to 2025",
-  "status": "ok"
+  "status": "ok",
+  "checked": "2026-12-24T22:14+00:00"
  },
  "tax": {
   "version": "2023",
   "covers": "to 2023",
-  "status": "ok"
+  "status": "ok",
+  "checked": "2026-12-24T22:14+00:00",
+  "updated": "2026-12-24"
  },
  "slavery": {
   "version": "2023",
@@ -25,31 +62,43 @@
   "status": "ok"
  },
  "population": {
-  "version": "2025",
-  "covers": "to 2025",
-  "status": "ok"
+  "version": "2023",
+  "covers": "to 2023",
+  "status": "ok",
+  "checked": "2026-12-24T22:14+00:00",
+  "updated": "2026-12-24"
  },
  "births": {
   "version": "2022",
   "covers": "to 2022",
-  "status": "ok"
+  "status": "ok",
+  "checked": "2026-12-24T22:14+00:00",
+  "updated": "2026-12-24"
  },
  "schooling": {
   "version": "2025",
   "covers": "to 2025",
-  "status": "ok"
+  "status": "ok",
+  "checked": "2026-12-24T22:14+00:00",
+  "updated": "2026-12-24"
  },
  "spending": {
   "version": "2025",
   "covers": "to 2025",
-  "status": "ok"
+  "status": "ok",
+  "checked": "2026-12-24T22:14+00:00",
+  "updated": "2026-12-24"
  },
  "news": {
-  "status": "starts with the first automatic update"
+  "status": "ok",
+  "checked": "2026-12-24T22:14+00:00",
+  "version": "2026-12-23",
+  "covers": "to 2026-12-23",
+  "updated": "2026-12-24"
  },
  "publish": {
   "status": "ok",
-  "at": "2026-12-24T10:19+00:00"
+  "at": "2026-12-24T22:14+00:00"
  },
  "minds": {
   "version": "2024",
@@ -59,17 +108,23 @@
  "everyday": {
   "version": "2025",
   "covers": "to 2025",
-  "status": "ok"
+  "status": "holding last good copy",
+  "checked": "2026-12-24T22:14+00:00",
+  "problem": "Reject: kept the last copy of moneyloss (Reject: values out of range)"
  },
  "trust": {
   "version": "2022",
   "covers": "to 2022",
-  "status": "ok"
+  "status": "ok",
+  "checked": "2026-12-24T22:14+00:00",
+  "updated": "2026-12-24"
  },
  "defi": {
-  "version": "2026-12-23",
-  "covers": "to 2026-12-23",
-  "status": "ok"
+  "version": "2026-12-24",
+  "covers": "to 2026-12-24",
+  "status": "ok",
+  "checked": "2026-12-24T22:14+00:00",
+  "updated": "2026-12-24"
  },
  "crypto": {
   "version": "2026",
@@ -97,14 +152,18 @@
   "status": "ok"
  },
  "ucdp_wars": {
-  "version": "25.1",
-  "covers": "1946-2024",
-  "status": "ok"
+  "version": "261",
+  "covers": "1946-2025",
+  "status": "ok",
+  "checked": "2026-12-24T22:14+00:00",
+  "updated": "2026-12-24"
  },
  "freedom_house": {
   "version": "2025",
   "covers": "to 2025",
-  "status": "ok"
+  "status": "holding last good copy",
+  "checked": "2026-12-24T22:14+00:00",
+  "problem": "Reject: 4733 rows to 2025"
  },
  "draft": {
   "version": "2026",
@@ -114,10 +173,17 @@
  "words": {
   "version": "2022",
   "covers": "to 2022",
-  "status": "ok"
+  "status": "ok",
+  "checked": "2026-12-24T22:14+00:00",
+  "fetched": "2026-12-24",
+  "updated": "2026-12-24"
  },
  "views": {
-  "status": "starts with the first automatic update"
+  "status": "ok",
+  "checked": "2026-12-24T22:14+00:00",
+  "version": "2026-11",
+  "covers": "to 2026-11",
+  "updated": "2026-12-24"
  },
  "crosschecks": {
   "version": "2026",
