@@ -5,13 +5,13 @@
   "end_month": 24311,
   "status": "ok",
   "war_end": 24311,
-  "checked": "2026-12-27T07:26+00:00",
+  "checked": "2026-12-28T07:53+00:00",
   "per_month": 2148,
   "updated": "2026-12-24"
  },
  "ucdp_monthly": {
   "status": "ok",
-  "checked": "2026-12-27T07:26+00:00",
+  "checked": "2026-12-28T07:53+00:00",
   "version": "2026-11",
   "covers": "to 2026-11",
   "files": {
@@ -47,13 +47,13 @@
   "version": "16.0",
   "covers": "to 2025",
   "status": "ok",
-  "checked": "2026-12-27T07:26+00:00"
+  "checked": "2026-12-28T07:53+00:00"
  },
  "tax": {
   "version": "2023",
   "covers": "to 2023",
   "status": "ok",
-  "checked": "2026-12-27T07:26+00:00",
+  "checked": "2026-12-28T07:53+00:00",
   "updated": "2026-12-24"
  },
  "slavery": {
@@ -65,40 +65,40 @@
   "version": "2023",
   "covers": "to 2023",
   "status": "ok",
-  "checked": "2026-12-27T07:26+00:00",
+  "checked": "2026-12-28T07:53+00:00",
   "updated": "2026-12-24"
  },
  "births": {
   "version": "2022",
   "covers": "to 2022",
   "status": "ok",
-  "checked": "2026-12-27T07:26+00:00",
+  "checked": "2026-12-28T07:53+00:00",
   "updated": "2026-12-24"
  },
  "schooling": {
   "version": "2025",
   "covers": "to 2025",
   "status": "ok",
-  "checked": "2026-12-27T07:26+00:00",
+  "checked": "2026-12-28T07:53+00:00",
   "updated": "2026-12-24"
  },
  "spending": {
   "version": "2025",
   "covers": "to 2025",
   "status": "ok",
-  "checked": "2026-12-27T07:26+00:00",
+  "checked": "2026-12-28T07:53+00:00",
   "updated": "2026-12-24"
  },
  "news": {
   "status": "ok",
-  "checked": "2026-12-27T07:26+00:00",
-  "version": "2026-12-26",
-  "covers": "to 2026-12-26",
-  "updated": "2026-12-27"
+  "checked": "2026-12-28T07:53+00:00",
+  "version": "2026-12-27",
+  "covers": "to 2026-12-27",
+  "updated": "2026-12-28"
  },
  "publish": {
   "status": "ok",
-  "at": "2026-12-27T07:26+00:00"
+  "at": "2026-12-28T07:53+00:00"
  },
  "minds": {
   "version": "2024",
@@ -109,22 +109,22 @@
   "version": "2025",
   "covers": "to 2025",
   "status": "holding last good copy",
-  "checked": "2026-12-27T07:26+00:00",
+  "checked": "2026-12-28T07:53+00:00",
   "problem": "Reject: kept the last copy of moneyloss (Reject: values out of range)"
  },
  "trust": {
   "version": "2022",
   "covers": "to 2022",
   "status": "ok",
-  "checked": "2026-12-27T07:26+00:00",
+  "checked": "2026-12-28T07:53+00:00",
   "updated": "2026-12-24"
  },
  "defi": {
-  "version": "2026-12-27",
-  "covers": "to 2026-12-27",
+  "version": "2026-12-28",
+  "covers": "to 2026-12-28",
   "status": "ok",
-  "checked": "2026-12-27T07:26+00:00",
-  "updated": "2026-12-27"
+  "checked": "2026-12-28T07:53+00:00",
+  "updated": "2026-12-28"
  },
  "crypto": {
   "version": "2026",
@@ -155,14 +155,14 @@
   "version": "261",
   "covers": "1946-2025",
   "status": "ok",
-  "checked": "2026-12-27T07:26+00:00",
+  "checked": "2026-12-28T07:53+00:00",
   "updated": "2026-12-24"
  },
  "freedom_house": {
   "version": "2025",
   "covers": "to 2025",
   "status": "holding last good copy",
-  "checked": "2026-12-27T07:26+00:00",
+  "checked": "2026-12-28T07:53+00:00",
   "problem": "Reject: 4733 rows to 2025"
  },
  "draft": {
@@ -174,13 +174,13 @@
   "version": "2022",
   "covers": "to 2022",
   "status": "ok",
-  "checked": "2026-12-27T07:26+00:00",
+  "checked": "2026-12-28T07:53+00:00",
   "fetched": "2026-12-24",
   "updated": "2026-12-24"
  },
  "views": {
   "status": "ok",
-  "checked": "2026-12-27T07:26+00:00",
+  "checked": "2026-12-28T07:53+00:00",
   "version": "2026-11",
   "covers": "to 2026-11",
   "updated": "2026-12-24"
